@@ -1,0 +1,1 @@
+.venv/bin/python -m agent.app.main --startup-command python3 src/agent/scripts/sample_startup.py --config src/agent/config/agent.toml

@@ -205,3 +205,10 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Local project files
+.idea/
+.claude/
+.agent/
+agent.zip
+src/agent/config/agent.toml
